@@ -29,6 +29,3 @@
 | [Movie Website](https://github.com/Baldauren1/webback_final_movie) | Full-stack app with JWT auth, REST API and TMDB integration | Node.js, Express, MongoDB |
 | [Weather App](https://github.com/Baldauren1/weaterapp_mba-dev) | Android weather app with Firebase and MVVM | Kotlin, Jetpack Compose |
 
-### 📊 GitHub stats
-
-![Stats](https://github-readme-stats.vercel.app/api?username=Baldauren1&show_icons=true&theme=tokyonight&hide_border=true)
