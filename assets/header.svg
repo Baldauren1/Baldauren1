@@ -1,33 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240">
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#2a7fff"/>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7dd3fc"/>
+      <stop offset="0.5" stop-color="#60a5fa"/>
       <stop offset="1" stop-color="#a78bfa"/>
     </linearGradient>
-    <clipPath id="reveal">
-      <rect x="0" y="0" width="0" height="220">
-        <animate attributeName="width" from="0" to="900" dur="2s" fill="freeze"/>
-      </rect>
-    </clipPath>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#2563eb" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1e3a5f" stroke-width="0.7"/>
+    </pattern>
   </defs>
-  <rect width="900" height="220" rx="16" fill="#0a0f1e"/>
-  <g stroke="#2a7fff" stroke-opacity="0.25" stroke-width="1">
-    <line x1="90" y1="40" x2="200" y2="90"/>
-    <line x1="200" y1="90" x2="330" y2="30"/>
-    <line x1="700" y1="170" x2="820" y2="110"/>
-    <line x1="820" y1="110" x2="760" y2="40"/>
+
+  <rect width="900" height="240" rx="18" fill="#070b14"/>
+  <rect width="900" height="240" rx="18" fill="url(#grid)" opacity="0.5"/>
+  <circle cx="450" cy="120" r="280" fill="url(#glow)"/>
+
+  <rect x="0" y="0" width="900" height="2" fill="#60a5fa" opacity="0.6">
+    <animate attributeName="y" values="0;238;0" dur="6s" repeatCount="indefinite"/>
+  </rect>
+
+  <g stroke="#60a5fa" stroke-width="2" fill="none" opacity="0.7">
+    <path d="M 24 44 L 24 24 L 44 24"/>
+    <path d="M 856 24 L 876 24 L 876 44"/>
+    <path d="M 24 196 L 24 216 L 44 216"/>
+    <path d="M 876 196 L 876 216 L 856 216"/>
   </g>
-  <g fill="#7fbcff">
-    <circle cx="90" cy="40" r="3"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.4s" repeatCount="indefinite"/></circle>
-    <circle cx="200" cy="90" r="3"><animate attributeName="opacity" values="1;0.2;1" dur="2.4s" repeatCount="indefinite"/></circle>
-    <circle cx="330" cy="30" r="3"><animate attributeName="opacity" values="0.2;1;0.2" dur="3s" repeatCount="indefinite"/></circle>
-    <circle cx="700" cy="170" r="3"><animate attributeName="opacity" values="1;0.2;1" dur="2.8s" repeatCount="indefinite"/></circle>
-    <circle cx="820" cy="110" r="3"><animate attributeName="opacity" values="0.2;1;0.2" dur="2s" repeatCount="indefinite"/></circle>
-    <circle cx="760" cy="40" r="3"><animate attributeName="opacity" values="1;0.2;1" dur="3.2s" repeatCount="indefinite"/></circle>
+
+  <text x="60" y="44" font-family="monospace" font-size="14" fill="#64748b">~/zaman</text>
+  <text x="840" y="44" text-anchor="end" font-family="monospace" font-size="14" fill="#64748b">ASTANA · KZ</text>
+
+  <g fill="#7dd3fc">
+    <circle cx="120" cy="90" r="3"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="200" cy="150" r="3"><animate attributeName="opacity" values="1;0.2;1" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="740" cy="90" r="3"><animate attributeName="opacity" values="0.2;1;0.2" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="800" cy="150" r="3"><animate attributeName="opacity" values="1;0.2;1" dur="2.8s" repeatCount="indefinite"/></circle>
   </g>
-  <g clip-path="url(#reveal)">
-    <text x="450" y="100" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700" fill="url(#g)">Zaman Baldauren</text>
-    <text x="450" y="148" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#9fb3c8">Flutter · Dart · Solidity · Foundry</text>
+  <g stroke="#2563eb" stroke-opacity="0.35" stroke-width="1">
+    <line x1="120" y1="90" x2="200" y2="150"/>
+    <line x1="740" y1="90" x2="800" y2="150"/>
   </g>
-  <rect x="330" y="172" width="240" height="3" rx="1.5" fill="url(#g)"/>
+
+  <text x="450" y="118" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="60" font-weight="700" fill="url(#title)" opacity="0">Zaman Baldauren
+    <animate attributeName="opacity" from="0" to="1" dur="1.2s" fill="freeze"/>
+  </text>
+  <rect x="380" y="138" width="140" height="2" rx="1" fill="url(#title)"/>
+
+  <text x="450" y="172" text-anchor="middle" font-family="monospace" font-size="20" fill="#cbd5e1">Software Engineer · Mobile · Graphics · DevOps basics</text>
+  <text x="450" y="206" text-anchor="middle" font-family="monospace" font-size="15" fill="#64748b">C++ · GLSL · Dart · Kotlin · Python · Terraform · Docker</text>
 </svg>
